@@ -387,26 +387,28 @@ Math.random() *
 
 item.addEventListener("click",()=>{
 
-game.score++;
+ if(item.textContent === "🍌"){
 
-}else{
+ game.score++;
 
-game.lives--;
+ }else{
 
-}
+        game.lives--;
 
-updateStats();
+    }
 
-item.remove();
+    updateStats();
 
-if(game.lives <= 0){
+    item.remove();
 
-endGame();
+    if(game.lives <= 0){
 
-}
+    endGame();
+
+  }
 
 });
-
+    
 try{
 
 gameArea.appendChild(item);
